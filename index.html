@@ -1,0 +1,152 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="/src/output.css" rel="stylesheet" />
+  </head>
+  <body>
+    <header
+      class="flex fixed top-0 left-0 w-full justify-between items-center bg-white shadow my-0 py-3"
+    >
+      <h3 class="">
+        <a href="#home" class="px-6 py-3 ml-4 hover:bg-gray-300 transition"
+          >Gourmet au Catering</a
+        >
+      </h3>
+      <ul class="flex gap-6">
+        <li>
+          <a href="#about" class="px-6 py-3 hover:bg-gray-300 transition"
+            >About</a
+          >
+        </li>
+        <li>
+          <a href="#menu" class="px-6 py-3 hover:bg-gray-300 transition"
+            >Menu</a
+          >
+        </li>
+        <li>
+          <a href="#contact" class="px-6 py-3 hover:bg-gray-300 transition"
+            >Contact</a
+          >
+        </li>
+      </ul>
+    </header>
+    <div
+      class="bg-[url('/image/Hamburger.jpg')] bg-cover bg-center bg-no-repeat w-full h-screen"
+    >
+      <!-- Title block -->
+      <div class="absolute bottom-0 w-full left-0 px-6 py-4">
+        <p class="text-gray-600 text-4xl">Le Catering</p>
+      </div>
+    </div>
+    <section id="about" class="py-20 flex justify-center">
+      <!-- image -->
+      <div
+        class="bg-[url('/image/toastedbread.jpg')] bg-cover bg-center bg-no-repeat w-2/5 h-screen"
+      ></div>
+
+      <!-- About Catering -->
+      <div class="w-2/5 pl-10 pt-5">
+        <h3 class="text-3xl pb-7 ml-20">About Catering</h3>
+        <h6 class="text-xl tracking-wide ml-20 mb-4">Tradition since 1889</h6>
+        <p>
+          The Catering was founded in blabla by Mr. Smith in lorem ipsum dolor
+          sit amet, consectetur adipiscing elit consectetur adipiscing elit, sed
+          do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim
+          ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut
+          aliquip ex ea commodo consequat. Duis aute iruredolor in reprehenderit
+          in voluptate velit esse cillum dolore eu fugiat nulla pariatur. We
+          only use seasonal ingredients.
+        </p>
+        <p class="mt-10 text-gray-500 font-serif">
+          Excepteur sint occaecat cupidatat non proident, sunt in culpa qui
+          officia deserunt mollit anim id est laborum consectetur adipiscing
+          elit, sed do eiusmod temporincididunt ut labore et dolore magna
+          aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
+          laboris nisi ut aliquip ex ea commodo consequat.
+        </p>
+      </div>
+    </section>
+    <hr class="text-gray-200 w-4/5 mx-auto" />
+    <section id="menu" class="flex py-20 justify-center">
+      <div class="mr-20">
+        <h2 class="text-4xl flex justify-center pb-10">Our Menu</h2>
+        <h4 class="text-2xl pb-4">Bread Basket</h4>
+        <p class="pb-10">
+          Assortment of fresh baked fruit breads and muffins 5.50
+        </p>
+        <h4 class="text-2xl pb-4">Honey Almond Granola with Fruits</h4>
+        <p class="pb-10">
+          Natural cereal of honey toasted oats, raisins, almonds and dates 7.00
+        </p>
+        <h4 class="text-2xl pb-4">Belgian Waffle</h4>
+        <p class="pb-10">Vanilla flavored batter with malted flour 7.50</p>
+        <h4 class="text-2xl pb-4">Scrambled eggs</h4>
+        <p class="pb-10">
+          Scrambled eggs, roasted red pepper and garlic, with green onions 7.50
+        </p>
+        <h4 class="text-2xl pb-4">Blueberry Pancakes</h4>
+        <p class="pb-10">With syrup, butter and lots of berries 8.50</p>
+      </div>
+      <!-- image 2 -->
+      <div
+        class="bg-[url('/image/Granola.jpg')] bg-cover bg-center bg-no-repeat w-2/5 h-screen"
+      ></div>
+    </section>
+    <hr class="text-gray-200 w-4/5 mx-auto" />
+    <!-- contact section -->
+    <section id="contact" class="w-4/5 mx-auto">
+      <h3 class="text-3xl mt-25 mb-10">Contact</h3>
+      <p>
+        We offer full-service catering for any event, large or small. We
+        understand your needs and we will cater the food to satisfy the biggerst
+        criteria of them all, both look and taste. Do not hesitate to contact
+        us.
+      </p>
+      <h5 class="text-teal-950 text-xl py-5">
+        Catering Service, 42nd Living St, 43043 New York, NY
+      </h5>
+      <p class="pb-5">
+        You can also contact us by phone 00553123-2323 or email
+        catering@catering.com, or you can send us a message here:
+      </p>
+    </section>
+    <section class="w-4/5 mx-auto">
+      <form>
+        <input
+          type="text"
+          placeholder="Name"
+          class="w-270 h-14 border-0 border-gray-700 rounded-sm mx-auto mb-2 text-sm p-1 bg-white"
+        />
+        <hr class="text-gray-200" />
+        <input
+          type="number"
+          placeholder="How many people"
+          class="w-270 h-14 border-0 border-gray-700 rounded-sm mx-auto mb-2 text-sm p-1 bg-white"
+        />
+        <hr class="text-gray-200" />
+        <input
+          type="datetime"
+          placeholder="16/11/2020 20:00"
+          class="w-270 h-14 border-0 border-gray-700 rounded-sm mx-auto mb-2 text-sm p-1 bg-white"
+        />
+        <hr class="text-gray-200" />
+        <input
+          type="text"
+          placeholder="Message / Special requirements"
+          class="w-270 h-14 border-0 border-gray-700 rounded-sm mx-auto mb-2 text-sm p-1 bg-white"
+        />
+        <hr class="text-gray-200 pt-1" />
+        <button
+          class="bg-gray-200 text-black p-2 w-40 my-6 mb-15 hover:bg-gray-300 transition"
+        >
+          <a href="">Send Message</a>
+        </button>
+      </form>
+    </section>
+    <footer class="flex pt-20 bg-gray-200 justify-self-center items-center">
+      <h6 class="mb-15">Powered by w3.css</h6>
+    </footer>
+  </body>
+</html>
